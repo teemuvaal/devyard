@@ -1,0 +1,41 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Package.resolved is committed for apps (reproducible builds), excluded for libraries
+# This is an app — keep it:
+# Package.resolved
+
+# Xcode (in case you ever open with Xcode)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Devyard app runtime
+.devyard.json
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
